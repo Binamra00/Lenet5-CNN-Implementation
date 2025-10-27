@@ -1,0 +1,11 @@
+# Core PyTorch (install CPU/GPU via official instructions if needed)
+torch~=2.9.0
+torchvision~=0.24.0
+torchaudio
+
+# Data and visualization
+numpy
+matplotlib~=3.10.7
+seaborn~=0.13.2
+scikit-learn~=1.7.2
+pandas~=2.3.3
